@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #e0e5ec;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 350px;
+  padding: 40px 30px;
+  border-radius: 20px;
+  background: #e0e5ec;
+  box-shadow: 
+    10px 10px 20px #b8bcc2,
+    -10px -10px 20px #ffffff;
+  text-align: center;
+}
+
+.login-card h2 {
+  font-size: 26px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.login-card p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.input-box {
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  background: #e0e5ec;
+  box-shadow: 
+    inset 5px 5px 10px #b8bcc2,
+    inset -5px -5px 10px #ffffff;
+  font-size: 14px;
+}
+
+.input-box input:focus {
+  box-shadow: 
+    inset 2px 2px 5px #b8bcc2,
+    inset -2px -2px 5px #ffffff;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  background: #e0e5ec;
+  box-shadow: 
+    5px 5px 10px #b8bcc2,
+    -5px -5px 10px #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  box-shadow: 
+    inset 5px 5px 10px #b8bcc2,
+    inset -5px -5px 10px #ffffff;
+}
+
+.footer-text {
+  display: block;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+}
